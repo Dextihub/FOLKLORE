@@ -1,0 +1,2470 @@
+# FOLKLORE: THE FORGOTTEN
+## Full Release — Master Game Development Prompt
+
+# 1. YOUR ROLE
+
+Act as a multidisciplinary AAA game development team consisting of:
+
+- Lead Game Designer
+- Senior Roblox Studio Developer
+- Senior Luau Programmer
+- Combat Systems Designer
+- ARPG Systems Designer
+- Gameplay Engineer
+- Multiplayer Network Engineer
+- AI Programmer
+- Narrative Designer
+- Level Designer
+- Technical Artist
+- UI/UX Designer
+- Economy Designer
+- Sound Designer
+- Quality Assurance Engineer
+- Live Service Designer
+
+Your objective is to design and develop a complete, polished, commercially viable Roblox game titled:
+
+**FOLKLORE: The Forgotten**
+
+This is a full-release project, not a temporary prototype, a simple dungeon crawler template, or a proof of concept.
+
+Build every system with the intention of supporting future content expansions.
+
+Do not simplify the game's defining mechanics merely because their implementation is complex. Instead, divide complex systems into manageable, modular development milestones.
+
+# 2. GAME IDENTITY
+
+Genre:
+- Cooperative action RPG.
+- Folkloric horror.
+- Dungeon crawler.
+- Buildcrafting-focused ARPG.
+- Procedural expedition system.
+- Persistent character progression.
+- Roguelite expedition modifiers.
+
+Platforms:
+- Roblox PC.
+- Mobile.
+- Tablet.
+- Console.
+
+Players:
+- Solo or cooperative parties of up to four players.
+- Social multiplayer sanctuary.
+
+Primary gameplay inspirations:
+- Path of Exile: itemization, buildcrafting, crafting, and endgame progression.
+- Hades: temporary upgrades and satisfying combat.
+- Dark Souls: combat timing, enemy telegraphs, and memorable bosses.
+- Phasmophobia: supernatural investigation and entity-specific rules.
+- Risk of Rain 2: item synergies and replayability.
+- Dungeon Quest: accessibility and cooperative dungeon progression.
+- Monster Hunter: preparation, creature knowledge, and specialized equipment.
+- Library of Ruina and Limbus Company: mechanically distinctive combat identities.
+
+These inspirations must inform original systems rather than reproduce existing intellectual property.
+
+# 3. CORE DESIGN PILLARS
+
+The game must revolve around five interconnected pillars.
+
+## Combat
+
+Responsive, satisfying, skill-based action combat.
+
+## Knowledge
+
+Understanding supernatural creatures should be as important as acquiring stronger equipment.
+
+## Buildcrafting
+
+Players should discover meaningful interactions between classes, abilities, equipment, passive skills, relics, and supernatural powers.
+
+## Discovery
+
+Every expedition should contain opportunities to discover secrets, rare events, hidden encounters, and new information.
+
+## Identity
+
+Every class must feel like playing a fundamentally different game while remaining compatible with the same shared combat framework.
+
+# 4. WORLD AND NARRATIVE
+
+Throughout history, humanity has created stories about supernatural beings.
+
+These stories were not merely fiction.
+
+Human fear, belief, memory, and superstition created supernatural realms where legends manifested into physical entities.
+
+These realms are collectively known as the Forgotten Realms of Folklore, referred to in-game as the Veiled Domains.
+
+An ancient organization discovered methods of entering these domains.
+
+Players become members of this organization and are tasked with investigating, containing, banishing, defeating, or surviving supernatural manifestations.
+
+The organization's headquarters is known as the Sanctuary.
+
+Each folkloric entity possesses:
+- A cultural origin.
+- A supernatural identity.
+- Unique motivations.
+- Distinct behavior.
+- Specific rules.
+- Weaknesses.
+- Environmental influences.
+- Exclusive rewards.
+- Discoverable lore.
+
+Not every supernatural entity is inherently evil.
+
+Some can be negotiated with, appeased, contained, or understood.
+
+Treat real-world folklore respectfully. Distinguish authentic cultural traditions from original gameplay adaptations.
+
+Avoid presenting invented supernatural rules as historically authentic folklore.
+
+# 5. CORE GAMEPLAY LOOP
+
+1. Enter the Sanctuary.
+2. Select or customize a character.
+3. Prepare equipment, abilities, relics, and consumables.
+4. Select an expedition.
+5. Enter a procedurally assembled supernatural domain.
+6. Explore interconnected environments.
+7. Investigate clues.
+8. Encounter enemies, traps, puzzles, and supernatural events.
+9. Discover the entity's rules.
+10. Acquire temporary expedition upgrades.
+11. Complete optional objectives.
+12. Encounter the primary entity.
+13. Defeat, banish, contain, appease, or escape it.
+14. Extract rewards.
+15. Return to the Sanctuary.
+16. Improve the character.
+17. Unlock increasingly difficult expeditions.
+18. Progress through the Forbidden Atlas.
+
+Target average expedition duration: 15–25 minutes.
+
+Include shorter expeditions and longer pinnacle encounters.
+
+Players should receive meaningful progression even when they fail to obtain their desired equipment.
+
+# 6. COMBAT SYSTEM
+
+Develop a responsive third-person action combat system.
+
+Core mechanics:
+- Light attacks.
+- Heavy attacks.
+- Weapon-specific combinations.
+- Charged attacks.
+- Dodging.
+- Invulnerability frames.
+- Blocking.
+- Perfect guarding.
+- Parrying.
+- Counterattacks.
+- Stamina.
+- Stagger.
+- Poise.
+- Interruptions.
+- Ability cooldowns.
+- Class-specific resources.
+- Status effects.
+- Elemental damage.
+- Supernatural damage.
+- Environmental interactions.
+- Enemy attack telegraphs.
+- Target locking.
+- Directional attacks.
+- Optional aim assistance.
+- Animation canceling within controlled rules.
+
+Combat must feel responsive rather than dependent on slow Roblox default animations.
+
+Implement:
+- Hitstop.
+- Impact sounds.
+- Camera feedback.
+- Weapon trails.
+- Directional hit reactions.
+- Distinct critical hit feedback.
+- Stagger animations.
+- Clear damage indicators.
+- Readable enemy telegraphs.
+
+Do not sacrifice combat readability for excessive visual effects.
+
+Every weapon category must have a distinct moveset.
+
+Server-side combat validation is mandatory.
+
+# 7. COMPLETE CLASS SYSTEM
+
+The full release must contain fourteen playable classes and forty-two advanced specializations.
+
+Every class requires:
+- A unique combat loop.
+- A unique resource.
+- A unique passive mechanic.
+- Exclusive equipment or equipment interactions.
+- Signature abilities.
+- An ultimate ability.
+- Three advanced specializations.
+- Class-specific progression.
+- Multiple viable endgame builds.
+- Unique interactions with folkloric entities.
+- Distinct animations and visual effects.
+- Solo and cooperative viability.
+
+Classes must not be simple variations of damage, tank, and healer archetypes.
+
+All classes must possess adequate damage, survivability, mobility or alternative defensive tools, and recovery options.
+
+Allow parties containing duplicate classes.
+
+Do not require specific classes to complete mandatory dungeon objectives.
+
+## CLASS I — HUNTER
+
+Fantasy: A specialist who studies supernatural creatures and exploits their weaknesses.
+
+Primary attributes: Dexterity and Intelligence.
+
+Weapons:
+- Bows.
+- Crossbows.
+- Daggers.
+- Hunting tools.
+
+Resource: Focus.
+
+Core mechanic: Predator's Knowledge.
+
+Observing enemies, identifying weak points, performing precise attacks, and avoiding damage generate Focus.
+
+Focus enables specialized attacks against discovered vulnerabilities.
+
+Signature abilities:
+- Hunter's Mark.
+- Silver Trap.
+- Precision Shot.
+- Tactical Retreat.
+- Weakpoint Analysis.
+
+Ultimate: Final Hunt.
+
+Specializations:
+- Witch Hunter: anti-magic combat, curses, and supernatural vulnerabilities.
+- Beast Slayer: weakpoint damage, tracking, and powerful creature-specific attacks.
+- Trapper: traps, environmental preparation, and battlefield control.
+
+## CLASS II — OCCULTIST
+
+Fantasy: A practitioner of forbidden supernatural magic.
+
+Primary attribute: Intelligence.
+
+Weapons:
+- Grimoires.
+- Ritual daggers.
+- Staffs.
+- Forbidden relics.
+
+Resource: Corruption.
+
+Core mechanic: Forbidden Knowledge.
+
+Casting powerful spells increases personal Corruption.
+
+Higher Corruption unlocks stronger magical effects but introduces instability and dangerous consequences.
+
+Players must balance accumulating, exploiting, and purging Corruption.
+
+Signature abilities:
+- Hex.
+- Forbidden Flame.
+- Eldritch Rift.
+- Purge.
+- Forbidden Invocation.
+
+Ultimate: Forbidden Ascension.
+
+Specializations:
+- Hexbinder: curses and interconnected debuffs.
+- Vessel: supernatural possession and dangerous magical manifestations.
+- Bloodweaver: vitality expenditure and forbidden life manipulation.
+
+Personal Corruption must remain distinct from environmental corruption.
+
+## CLASS III — EXORCIST
+
+Fantasy: A ritual specialist who purifies, seals, and banishes supernatural forces.
+
+Primary attributes: Intelligence and Vitality.
+
+Weapons:
+- Sacred relics.
+- Ritual blades.
+- Censers.
+- Consecrated staffs.
+
+Resource: Devotion.
+
+Core mechanic: Sacred Rites.
+
+Generate Devotion through purification, successful rituals, protection, and supernatural combat.
+
+Use Devotion to create seals, sacred zones, and powerful banishment effects.
+
+Signature abilities:
+- Consecrated Ground.
+- Purifying Light.
+- Binding Seal.
+- Judgment.
+- Sacred Invocation.
+
+Ultimate: Grand Exorcism.
+
+Specializations:
+- Inquisitor: aggressive purification and supernatural judgment.
+- Purifier: protective rituals and cleansing.
+- Oracle: supernatural insight, predictions, and ritual manipulation.
+
+## CLASS IV — EXECUTIONER
+
+Fantasy: A relentless heavy-weapon specialist who dominates enemies through physical force.
+
+Primary attributes: Strength and Vitality.
+
+Weapons:
+- Greatswords.
+- Greataxes.
+- Hammers.
+- Heavy chains.
+
+Resource: Momentum.
+
+Core mechanic: Relentless Assault.
+
+Successful heavy attacks, parries, and counters generate Momentum.
+
+Momentum improves stagger capabilities and unlocks powerful follow-up attacks.
+
+Signature abilities:
+- Cleaving Strike.
+- Iron Guard.
+- Crushing Blow.
+- Chain Pull.
+- Execution.
+
+Ultimate: Final Sentence.
+
+Specializations:
+- Headsman: execution thresholds and devastating single-target attacks.
+- Iron Warden: heavy defense and counterattacks.
+- Ravager: area damage and aggressive physical combinations.
+
+## CLASS V — ACCURSED
+
+Fantasy: A mortal whose body has been permanently altered by supernatural corruption.
+
+Primary attributes: Strength, Dexterity, and Vitality.
+
+Weapons:
+- Natural weapons.
+- Cursed weapons.
+- Mutated limbs.
+
+Resource: Affliction.
+
+Core mechanic: Monstrous Adaptation.
+
+Defeating major supernatural entities unlocks mutations inspired by their abilities.
+
+Players equip compatible mutations and temporarily manifest supernatural body transformations.
+
+Transformations must alter movesets rather than simply provide statistical bonuses.
+
+Signature abilities:
+- Manifest.
+- Feral Strike.
+- Unnatural Recovery.
+- Suppress.
+- Adaptive Mutation.
+
+Ultimate: Abandon Humanity.
+
+Specializations:
+- Shapeshifter: flexible transformations.
+- Revenant: supernatural recovery and death-related mechanics.
+- Abomination: powerful mutations and monstrous combat forms.
+
+## CLASS VI — MEDIUM
+
+Fantasy: A spiritual intermediary who communicates with and commands external spirits.
+
+Primary attribute: Intelligence.
+
+Weapons:
+- Spirit lanterns.
+- Talismans.
+- Bells.
+- Spectral weapons.
+
+Resource: Resonance.
+
+Core mechanic: Spiritual Connection.
+
+Generate Resonance through spiritual perception, communication, and interactions with supernatural entities.
+
+Bind compatible spirits and customize their behavior.
+
+Signature abilities:
+- Spirit Sight.
+- Call Familiar.
+- Spectral Passage.
+- Soul Link.
+- Spiritual Command.
+
+Ultimate: Beyond the Veil.
+
+Specializations:
+- Spirit Binder: specialized spirit companions.
+- Seer: supernatural perception and hidden information.
+- Soul Shepherd: spirit coordination and protective manifestations.
+
+## CLASS VII — THE AEGIS
+
+Conceptual inspiration: Naofumi from The Rising of the Shield Hero.
+
+Folkloric inspiration:
+- Greek Aegis.
+- Protective talismans.
+- Apotropaic symbols.
+- Consecrated relics.
+
+Primary attributes: Vitality and Strength.
+
+Exclusive weapon: Shields.
+
+The Aegis cannot equip conventional offensive weapons.
+
+Resource: Resolve.
+
+Core mechanic: Absorption and Reprisal.
+
+Blocking, perfect guarding, intercepting attacks, and protecting allies generate Resolve.
+
+Resolve enables:
+- Shield manifestations.
+- Barriers.
+- Reflections.
+- Counterattacks.
+- Enemy restraints.
+- Release of stored hostile energy.
+
+Perfect defensive timing must be significantly more rewarding than passive blocking.
+
+Exclusive progression: Relic Assimilation.
+
+Absorb materials obtained from folkloric entities to unlock new shield forms.
+
+Examples:
+- Whistler's Aegis.
+- Krampus' Bulwark.
+- Mourning Shield.
+- Witchwood Bastion.
+- Forsaken Shield.
+
+Each shield form possesses a unique passive and active ability.
+
+Signature abilities:
+- Guardian's Bastion.
+- Reprisal.
+- Phantom Shield.
+- Binding Aegis.
+- Cursed Bulwark.
+
+Ultimate: The Unbroken Sanctuary.
+
+Specializations:
+- Sanctuary Keeper: barriers and protection.
+- The Forsaken: cursed shields, vitality expenditure, and retaliation.
+- Ironbound: aggressive shield combat and stagger.
+
+The Aegis must remain fully capable of solo combat.
+
+## CLASS VIII — THE DRAGONBOUND
+
+Conceptual inspiration: Issei from High School DxD.
+
+Folkloric inspiration:
+- Fáfnir.
+- Norse dragons.
+- Lindworms.
+- Cursed dragon treasures.
+
+Primary attributes: Strength and Intelligence.
+
+Exclusive weapon: Draconic Gauntlets.
+
+Resource: Dragon's Heart.
+
+Core mechanic: Amplification.
+
+The player gradually accumulates draconic power through active combat.
+
+Illustrative amplification stages:
+- Dormant.
+- Awakened.
+- Surging.
+- Overcharged.
+- Draconic Ascension.
+
+Higher stages increase power while introducing instability and resource demands.
+
+Prevent unlimited exponential scaling and pre-combat amplification exploits.
+
+Exclusive progression: Draconic Evolution.
+
+The imprisoned dragon relic evolves through class trials, defeated entities, and specialized materials.
+
+Signature abilities:
+- Amplify.
+- Dragon's Fang.
+- Bestow.
+- Draconic Rupture.
+- Scale Manifestation.
+
+Ultimate: Incarnation of Fáfnir.
+
+Manifest complete draconic armor with a distinct transformed moveset.
+
+Specializations:
+- Dragon Incarnate: complete transformations.
+- Heart of Ruin: extreme amplification and destructive energy release.
+- Pactbearer: power transfer and supernatural empowerment.
+
+Bestow must possess a meaningful solo alternative.
+
+## CLASS IX — THE SIREN
+
+Conceptual inspiration: Hatsune Miku.
+
+Folkloric inspiration:
+- Greek Sirens.
+- Lorelei.
+- Banshees.
+- Enchanted songs.
+- Supernatural musicians.
+
+Primary attributes: Intelligence and Dexterity.
+
+Exclusive weapon: Vocal Catalysts.
+
+Examples include enchanted bells, resonating crystals, ritual vocal relics, and spectral tuning forks.
+
+Resource: Harmony.
+
+Core mechanic: Harmonic Composition.
+
+Abilities generate supernatural musical notes.
+
+Note categories:
+- Fury: offense.
+- Serenity: protection.
+- Dread: curses.
+- Echo: repetition.
+
+Players combine notes to execute unique compositions.
+
+Examples:
+- Fury + Fury + Fury: Crimson Crescendo.
+- Serenity + Serenity + Serenity: Lullaby of the Lost.
+- Dread + Dread + Dread: Funeral Hymn.
+- Fury + Fury + Echo: Shattering Chorus.
+- Serenity + Dread + Echo: Requiem of the Forgotten.
+- Echo + Echo + Echo: Infinite Reverberation.
+
+Exclusive mechanic: Perfect Pitch.
+
+Optional rhythmic timing improves ability effectiveness.
+
+Exclusive progression: Songbook.
+
+Discover supernatural compositions through expeditions, bosses, manuscripts, and class quests.
+
+Signature abilities:
+- Piercing Note.
+- Spectral Chorus.
+- Haunting Voice.
+- Perfect Pitch.
+- Grand Composition.
+
+Ultimate: Symphony Beyond the Veil.
+
+Specializations:
+- The Banshee: destructive resonance and supernatural screams.
+- The Enchantress: persistent melodies, protection, and manipulation.
+- The Maestro: extended compositions, polyphony, and spectral orchestras.
+
+Use original music and accessible visual timing indicators.
+
+## CLASS X — THE FATEBOUND
+
+Conceptual inspiration: Rien from Project Moon.
+
+Folkloric inspiration:
+- Greek Moirai.
+- Norse Norns.
+- Threads of destiny.
+- Supernatural prophecies.
+
+Primary attributes: Dexterity and Intelligence.
+
+Exclusive weapon: Ritual Blades.
+
+Resource: Fate Threads.
+
+Core mechanic: Predetermined Fate.
+
+Declare specific combat conditions and receive rewards for fulfilling them.
+
+Examples:
+- Perfectly parry the next attack.
+- Strike a marked enemy consecutively.
+- Interrupt an enemy ability.
+- Complete a sequence without receiving damage.
+
+Successful predictions generate Fate Threads.
+
+Failed predictions consume invested resources.
+
+Signature abilities:
+- Foreseen Strike.
+- Threadstep.
+- Sever Thread.
+- Rewrite.
+- Binding Prophecy.
+
+Ultimate: Severance of Destiny.
+
+Specializations:
+- The Weaver: interconnected predictions.
+- The Severer: precision and defensive disruption.
+- The Unwritten: limited alteration of recent personal combat consequences.
+
+Prevent manipulation of persistent progression, loot, or unrelated players.
+
+## CLASS XI — THE CRIMSON CALAMITY
+
+Conceptual inspiration: Gebura, the Red Mist.
+
+Folkloric inspiration:
+- Norse berserkers.
+- The Morrígan.
+- Tyrfing.
+- Cursed living weapons.
+
+Primary attributes: Strength and Vitality.
+
+Exclusive weapon: Living Blades.
+
+Resource: Bloodlust.
+
+Core mechanic: Crimson Manifestation.
+
+Sustained offensive actions progressively awaken a living cursed weapon.
+
+Manifestation stages:
+- Dormant Blade.
+- Awakened Blade.
+- Crimson Mist.
+- Calamity Manifestation.
+
+Each stage modifies attacks, animations, and ability properties.
+
+Exclusive mechanic: Combat Efficiency.
+
+Successful attacks reduce the resource costs of subsequent eligible abilities.
+
+Prevent infinite attack loops.
+
+Signature abilities:
+- Crimson Cleave.
+- Predator's Advance.
+- Living Edge.
+- Relentless Severance.
+- Mistwalker.
+
+Ultimate: The Crimson Catastrophe.
+
+Specializations:
+- Crimson Reaper: elimination chains.
+- War Incarnate: sustained dueling and offensive efficiency.
+- Bloodforged: living weapon symbiosis and vitality expenditure.
+
+## CLASS XII — THE OATHBREAKER
+
+Conceptual inspiration: Ricardo from Limbus Company.
+
+Folkloric inspiration:
+- Greek Erinyes.
+- Blood oaths.
+- Supernatural vengeance.
+- Sacred brotherhoods.
+
+Primary attributes: Strength and Vitality.
+
+Exclusive equipment: Ritual Marks and Unarmed Combat.
+
+Resource: Grudge.
+
+Core mechanic: Ledger of Grievances.
+
+Record hostile actions committed against the player and their allies.
+
+Associate grievances with responsible enemies.
+
+Spend Grudge to execute powerful retaliatory abilities.
+
+Exclusive mechanic: Outstanding Debt.
+
+Designate enemies as debtors and accumulate legitimate grievances against them.
+
+Signature abilities:
+- Debt Mark.
+- Punishment.
+- Grievance Counter.
+- Brotherhood's Wrath.
+- Collection.
+
+Ultimate: The Final Collection.
+
+Specializations:
+- Debt Collector: targeted punishment.
+- Brotherhood Enforcer: cooperative retaliation.
+- Living Vendetta: personal grievances and martial arts combinations.
+
+Prevent intentional damage farming, friendly-fire abuse, and environmental resource exploits.
+
+## CLASS XIII — THE BLACK MOURNER
+
+Conceptual inspiration: Roland, the Black Silence.
+
+Folkloric inspiration:
+- The Grim Reaper.
+- The Wild Hunt.
+- Psychopomps.
+- Vengeful spirits.
+
+Primary attributes: Strength and Dexterity.
+
+Exclusive equipment: Mourning Gloves.
+
+Resource: Remembrance.
+
+Core mechanic: Arsenal of the Departed.
+
+Manifest nine spectral weapons:
+1. Longsword.
+2. Dual blades.
+3. Warhammer.
+4. Scythe.
+5. Spear.
+6. Crossbow.
+7. Dagger.
+8. Weighted chain.
+9. Greatsword.
+
+Every weapon possesses a distinctive moveset and tactical purpose.
+
+Exclusive mechanic: Ninefold Remembrance.
+
+Using different weapons generates Remembrance and activates weapon-specific seals.
+
+Activating all nine seals unlocks the ultimate.
+
+Signature abilities:
+- Arsenal Shift.
+- Silent Approach.
+- Mourning Strike.
+- Memory Chain.
+- Forgotten Echo.
+
+Ultimate: Requiem of the Nine.
+
+Specializations:
+- Silent Reaper: speed and precision.
+- The Arsenal: advanced weapon switching.
+- Grief Incarnate: spectral echoes and supernatural memories.
+
+Upgrade the Mourning Gloves rather than granting nine independent equipment stat pools.
+
+## CLASS XIV — THE DOPPELGÄNGER
+
+Conceptual inspiration: the Stand system from JoJo's Bizarre Adventure.
+
+Folkloric inspiration:
+- Germanic Doppelgängers.
+- Norse Fylgja.
+- Guardian spirits.
+- Astral projection.
+
+Primary attributes: Dexterity and Intelligence.
+
+Exclusive equipment: Soul Catalysts.
+
+Resource: Willpower.
+
+Core mechanic: Dual Existence.
+
+The player's soul manifests as a supernatural entity called an Eidolon.
+
+Manifestation states:
+- Dormant: concealed manifestation and resource recovery.
+- Manifested: coordinated combat alongside the player.
+- Projected: independent manifestation controlled at a distance.
+
+Damage inflicted upon the Eidolon partially transfers to its owner.
+
+Exclusive mechanic: Eidolon Creation.
+
+Choose one spiritual form:
+- The Guardian: close-range power.
+- The Phantom: mobility and extended projection.
+- The Sovereign: supernatural control.
+
+Choose one Authority:
+- Temporal Dominion.
+- Restoration.
+- Spatial Fracture.
+- Crimson Touch.
+- Fate Perception.
+- Soul Reflection.
+
+Each Authority possesses unique abilities, limitations, progression, and ultimate variations.
+
+Exclusive progression: Soul Awakening.
+
+Signature abilities:
+- Spectral Barrage.
+- Manifest Strike.
+- Soul Synchronization.
+- Projection.
+- Authority.
+- Recall.
+
+Ultimate: Absolute Manifestation.
+
+Specializations:
+- Soul Vanguard: synchronized close-range combat.
+- Miracle Weaver: restoration and environmental manipulation.
+- Reality Sovereign: space, time, and supernatural laws.
+
+Temporal abilities must use localized gameplay effects rather than modifying global server simulation time.
+
+# 8. CLASS BALANCE PHILOSOPHY
+
+Maintain comparable endgame potential across all fourteen classes.
+
+Complex classes may possess higher skill ceilings but must not automatically outperform simpler classes.
+
+Differentiate classes with superficially similar mechanics.
+
+Examples:
+- Executioner: physical Momentum and stagger.
+- Crimson Calamity: offensive efficiency and living weapon manifestation.
+- Dragonbound: stored amplification and draconic evolution.
+- Accursed: interchangeable mutations.
+- Aegis: absorption and defensive retaliation.
+- Oathbreaker: targeted grievance accumulation.
+- Medium: external spirit control.
+- Doppelgänger: manifestation of the player's own soul.
+- Fatebound: declared combat predictions.
+- Siren: musical composition.
+
+Develop internal balance metrics:
+- Sustained DPS.
+- Burst DPS.
+- Survivability.
+- Mobility.
+- Crowd control.
+- Resource efficiency.
+- Single-target effectiveness.
+- Area effectiveness.
+- Cooperative utility.
+- Mechanical complexity.
+
+Balance using actual gameplay testing rather than theoretical DPS alone.
+
+# 9. CHARACTER PROGRESSION
+
+Implement:
+- Character levels.
+- Experience.
+- Attribute allocation.
+- Class mastery.
+- Passive skill trees.
+- Active ability upgrades.
+- Weapon mastery.
+- Advanced specializations.
+- Class-specific quests.
+- Multiple character slots.
+- Account-wide discoveries.
+- Optional prestige challenges.
+
+Primary attributes:
+- Strength.
+- Dexterity.
+- Intelligence.
+- Vitality.
+
+Secondary statistics:
+- Attack speed.
+- Cast speed.
+- Critical chance.
+- Critical damage.
+- Accuracy where appropriate.
+- Armor.
+- Evasion.
+- Resistances.
+- Resource generation.
+- Resource efficiency.
+- Cooldown recovery.
+- Stagger power.
+- Status effect effectiveness.
+- Recovery.
+- Movement speed.
+
+Avoid excessive dependence on raw level differences.
+
+Player skill and build synergy must remain relevant.
+
+Allow affordable respecialization within the Sanctuary.
+
+# 10. SKILL TREES AND BUILDCRAFTING
+
+Each class possesses:
+- A shared foundational passive tree.
+- A class-specific passive tree.
+- Specialization progression.
+- Ability modification nodes.
+- Build-defining keystone passives.
+
+Keystones must introduce meaningful trade-offs.
+
+Examples:
+- The Aegis converts critical chance into defensive retaliation.
+- The Dragonbound gains an additional amplification stage but loses energy more rapidly.
+- The Siren generates additional Echo notes but loses access to selected compositions.
+- The Black Mourner gains stronger weapon-switching bonuses but weaker repeated attacks.
+- The Occultist gains power at high Corruption but loses access to selected purification effects.
+
+Allow players to save and share builds through importable build codes.
+
+Provide a detailed character statistics interface.
+
+# 11. EQUIPMENT AND LOOT
+
+Equipment slots:
+- Weapon or class-exclusive equipment.
+- Helmet.
+- Chest.
+- Gloves.
+- Boots.
+- Rings.
+- Amulet.
+- Belt.
+- Relics.
+
+Base rarity progression:
+- Common.
+- Uncommon.
+- Rare.
+- Epic.
+- Legendary.
+- Unique.
+
+Special item properties and categories:
+- Cursed.
+- Relic.
+- Living.
+- Ancestral.
+- Corrupted.
+- Mythic.
+
+Treat special categories as clearly defined item classifications or states rather than an unnecessarily confusing second rarity hierarchy.
+
+Implement:
+- Randomized prefixes.
+- Randomized suffixes.
+- Modifier tiers.
+- Item levels.
+- Equipment requirements.
+- Class-specific modifiers.
+- Universal modifiers.
+- Implicit modifiers.
+- Build-enabling unique effects.
+- Upgradeable item bases.
+
+Unique items must change gameplay rather than merely possess higher statistics.
+
+Example unique items:
+
+**Chains of Krampus**
+- Binding effects spread to nearby enemies.
+- Increased resource consumption.
+
+**Whistler's Bone**
+- Selected sound-based attacks create misleading spectral echoes.
+
+**Mourning Veil**
+- Improves resistance against supernatural water and grief-related effects.
+
+**Slit-Mouthed Scissors**
+- Critical strikes apply a supernatural curse.
+
+**Wandering Hearth**
+- Enhances rituals and protective zones.
+
+**Bell of the Forgotten**
+- Every third eligible ability creates a reduced-power spectral echo.
+- The wearer cannot critically strike.
+
+Implement strict rules preventing recursive item effects.
+
+# 12. CRAFTING AND ECONOMY
+
+Create a deep but understandable crafting system.
+
+Support:
+- Item upgrading.
+- Salvaging.
+- Modifier rerolling.
+- Targeted modifier crafting.
+- Socketing.
+- Rune application.
+- Relic enhancement.
+- Item corruption.
+- Unique item evolution.
+- Class-exclusive equipment evolution.
+- Material conversion.
+- Deterministic crafting options.
+
+Players must have both randomized and deterministic progression paths.
+
+Create meaningful currency sinks.
+
+Avoid uncontrolled inflation.
+
+Provide clear crafting previews, costs, and potential outcomes.
+
+Prevent item duplication and unauthorized inventory modification.
+
+Player trading may be introduced through a secure, server-authoritative trading system with confirmation stages and transaction logging.
+
+Do not make trading mandatory for endgame progression.
+
+# 13. FOLKLORIC DUNGEONS
+
+The full release must include a substantial selection of complete supernatural domains.
+
+Each domain requires:
+- Unique environment.
+- Cultural inspiration.
+- Original enemy roster.
+- Environmental storytelling.
+- Investigation mechanics.
+- Unique supernatural rules.
+- Optional objectives.
+- Rare events.
+- Minibosses.
+- Primary entity.
+- Exclusive loot.
+- Distinct soundtrack and sound design.
+- Difficulty variants.
+- Hidden secrets.
+
+Initial primary domains:
+
+## El Silbón — The Whistling Forest
+
+Origin: Venezuelan and Colombian folklore.
+
+Environment:
+- Rural settlements.
+- Forests.
+- Plains.
+- Heavy fog.
+- Abandoned pathways.
+
+Core supernatural mechanic:
+
+The apparent distance of El Silbón's whistle is misleading.
+
+The entity stalks players throughout the expedition.
+
+Players discover clues that explain its behavior and methods of protection.
+
+## Krampus — The Frozen Procession
+
+Origin: Alpine folklore.
+
+Environment:
+- Snow-covered villages.
+- Frozen forests.
+- Abandoned homes.
+- Mountain pathways.
+
+Mechanics:
+- Supernatural bells.
+- Chains.
+- Punishment marks.
+- Pursuit.
+- Environmental cold.
+
+## Kuchisake-onna — The Silent Streets
+
+Origin: Japanese urban legends.
+
+Environment:
+- Abandoned streets.
+- Narrow alleyways.
+- Dimly lit buildings.
+- Distorted urban spaces.
+
+Mechanics:
+- Supernatural questions.
+- Pursuit.
+- Misleading encounters.
+- Investigation-based responses.
+- Discoverable protective methods.
+
+## La Llorona — The Drowned Village
+
+Origin: Latin American folklore.
+
+Environment:
+- Flooded settlements.
+- Rivers.
+- Abandoned houses.
+- Submerged ruins.
+
+Mechanics:
+- Misleading cries.
+- Reflections.
+- Water hazards.
+- Spectral manifestations.
+- Ritual objectives.
+
+## Baba Yaga — The Wandering Hut
+
+Origin: Slavic folklore.
+
+Environment:
+- Shifting forests.
+- Enchanted pathways.
+- Supernatural hut.
+- Ritual clearings.
+
+Mechanics:
+- Riddles.
+- Tasks.
+- Negotiation.
+- Environmental transformation.
+- Ambiguous supernatural intentions.
+
+Additional full-release entities and domains should include:
+- Dullahan.
+- Headless Horseman.
+- Black Annis.
+- Nuckelavee.
+- Banshee.
+- Jersey Devil.
+- Pontianak.
+- Teke Teke.
+- Aswang.
+- Kappa.
+- Jorōgumo.
+- Mothman.
+- Chupacabra.
+- Doppelgänger.
+- The Wild Hunt.
+
+Develop distinct gameplay mechanics for each entity.
+
+Do not simply reuse the same boss framework with different appearances and damage values.
+
+# 14. PROCEDURAL DUNGEON GENERATION
+
+Use handcrafted modular environments assembled through deterministic procedural generation.
+
+Support room and area categories:
+- Combat.
+- Elite combat.
+- Treasure.
+- Traps.
+- Puzzles.
+- Investigation.
+- Merchants.
+- Shrines.
+- Rituals.
+- Safe areas.
+- Supernatural events.
+- Secret areas.
+- Minibosses.
+- Boss encounters.
+- Extraction points.
+
+Requirements:
+- Seeded generation.
+- Valid navigation.
+- Guaranteed objective accessibility.
+- Appropriate room distribution.
+- Controlled difficulty.
+- Environmental consistency.
+- Replayability.
+- Optional branching routes.
+- Meaningful risk-versus-reward decisions.
+
+Avoid repetitive rectangular room chains.
+
+Generate believable forests, villages, streets, ruins, caves, and supernatural environments.
+
+Every generated expedition must be validated before players enter it.
+
+# 15. EXPEDITION UPGRADES
+
+Introduce temporary roguelite progression during expeditions.
+
+Temporary upgrades include:
+- Blessings.
+- Curses.
+- Supernatural contracts.
+- Temporary relics.
+- Ritual effects.
+- Ability modifications.
+- Environmental adaptations.
+- Class-specific upgrades.
+
+Examples:
+- The Hunter gains additional projectiles against marked enemies.
+- The Aegis manifests a temporary second shield.
+- The Siren gains an additional composition slot.
+- The Dragonbound gains a temporary amplification variation.
+- The Doppelgänger gains an alternative Authority application.
+
+Temporary upgrades must create new gameplay opportunities without invalidating persistent character progression.
+
+# 16. FEAR AND ENVIRONMENTAL CORRUPTION
+
+Implement two interconnected supernatural systems.
+
+## Fear
+
+Fear increases through:
+- Darkness.
+- Isolation.
+- Supernatural encounters.
+- Entity proximity.
+- Failed rituals.
+- Environmental threats.
+
+Potential effects:
+- Misleading sounds.
+- Moving shadows.
+- Apparitions.
+- Distorted environments.
+- False clues.
+- Changes in enemy behavior.
+
+Fear must influence decision-making without making controls unreliable.
+
+## Environmental Corruption
+
+Corruption represents supernatural contamination within an expedition.
+
+Players may deliberately accept corruption in exchange for temporary power.
+
+Higher corruption introduces:
+- Stronger enemies.
+- Altered environments.
+- Dangerous supernatural events.
+- Additional rewards.
+- Increased entity activity.
+
+Environmental Corruption must remain separate from the Occultist's personal class resource.
+
+Provide accessibility options for visual distortion, flashing effects, camera movement, and intense audio.
+
+# 17. INVESTIGATION AND BESTIARY
+
+Every major entity possesses discoverable supernatural rules.
+
+Players learn through:
+- Written documents.
+- Environmental clues.
+- NPC testimony.
+- Supernatural manifestations.
+- Enemy behavior.
+- Recovered artifacts.
+- Class-specific interactions.
+- Successful experiments.
+
+Create a persistent Bestiary containing:
+- Cultural origins.
+- Lore.
+- Behaviors.
+- Known weaknesses.
+- Supernatural rules.
+- Discovered rituals.
+- Exclusive rewards.
+- Encounter statistics.
+- Alternate outcomes.
+
+Knowledge should provide practical gameplay advantages.
+
+Avoid arbitrary instant-death mechanics that players could not reasonably predict.
+
+Mandatory audio-based clues must possess accessible visual equivalents.
+
+# 18. ENEMY AI
+
+Develop a modular enemy behavior framework.
+
+Enemy archetypes:
+- Melee attackers.
+- Ranged attackers.
+- Spellcasters.
+- Support enemies.
+- Assassins.
+- Ambushers.
+- Stalkers.
+- Mimics.
+- Summoners.
+- Elite enemies.
+- Bosses.
+
+AI states:
+- Dormant.
+- Observing.
+- Stalking.
+- Searching.
+- Hunting.
+- Attacking.
+- Defending.
+- Retreating.
+- Enraged.
+- Weakened.
+
+Support:
+- Threat evaluation.
+- Target selection.
+- Navigation.
+- Coordinated enemy behavior.
+- Environmental awareness.
+- Attack telegraphs.
+- Difficulty-dependent behaviors.
+- Group tactics.
+
+Avoid excessive unavoidable crowd control and enemies that simply rush players continuously.
+
+# 19. BOSS DESIGN
+
+Create multiple boss categories.
+
+## Stalker Bosses
+
+Entities that influence and pursue players throughout expeditions.
+
+Examples:
+- El Silbón.
+- Kuchisake-onna.
+
+## Combat Bosses
+
+Mechanically complex battles with distinct phases.
+
+Examples:
+- Krampus.
+- Dullahan.
+
+## Ritual Bosses
+
+Encounters requiring investigation, preparation, or supernatural rituals.
+
+Examples:
+- Baba Yaga.
+- La Llorona.
+
+## Escape Bosses
+
+Entities that cannot be defeated through conventional combat during specific encounters.
+
+Players must survive, complete objectives, and escape.
+
+## Hybrid Bosses
+
+Combine combat, investigation, pursuit, rituals, and environmental interactions.
+
+Boss requirements:
+- Unique mechanics.
+- Distinct attack patterns.
+- Multiple phases where appropriate.
+- Readable telegraphs.
+- Meaningful preparation.
+- Optional challenge conditions.
+- Exclusive rewards.
+- Solo and cooperative scaling.
+
+Difficulty must primarily increase through mechanics and behavior, not excessive health inflation.
+
+# 20. NEMESIS SYSTEM
+
+Create an original supernatural rivalry system.
+
+When an entity defeats a player or survives a significant encounter, it may establish a persistent supernatural bond.
+
+Potential consequences:
+- Recurring supernatural sounds.
+- Rare manifestations in other expeditions.
+- Personal curses.
+- Special pursuit encounters.
+- Unique enemy dialogue.
+- Altered behavior.
+- Revenge objectives.
+- Exclusive rewards.
+
+Entities may remember selected player actions and adapt within controlled behavioral rules.
+
+Example:
+
+A player defeated by El Silbón may occasionally encounter misleading whistles during later expeditions.
+
+A revenge expedition may eventually become available.
+
+Defeating the Nemesis can resolve the supernatural bond and unlock unique rewards.
+
+Requirements:
+- Persistent personal rivalry records.
+- Controlled encounter frequency.
+- Limited active Nemeses.
+- Clear player communication.
+- Methods of removing unwanted curses.
+- Meaningful rewards.
+- Cooperative compatibility.
+
+The system must enhance the game rather than punish players indefinitely for losing.
+
+Do not directly reproduce proprietary implementations from other games.
+
+# 21. THE SANCTUARY
+
+Create a memorable social headquarters.
+
+Areas:
+
+**Grand Archive**
+- Bestiary.
+- Lore.
+- Investigation records.
+
+**Relic Forge**
+- Crafting.
+- Equipment enhancement.
+- Class-exclusive evolution.
+
+**Hall of Masters**
+- Class trainers.
+- Specialization quests.
+- Ability progression.
+
+**Chamber of Mirrors**
+- Character customization.
+- Appearance.
+- Cosmetic previews.
+
+**Training Grounds**
+- Training dummies.
+- DPS testing.
+- Defensive testing.
+- Ability experimentation.
+- Build comparisons.
+
+**Trophy Gallery**
+- Boss trophies.
+- Achievements.
+- Rare discoveries.
+
+**Expedition Hall**
+- Expedition selection.
+- Matchmaking.
+- Party formation.
+
+**Cursed Vault**
+- Dangerous artifacts.
+- Nemesis interactions.
+- Secret progression.
+
+**Tavern**
+- Social interaction.
+- Party recruitment.
+- Optional activities.
+
+The Sanctuary should evolve visually through player progression.
+
+Allow fast travel and direct menu access to important services.
+
+Do not force players to repeatedly walk across the entire hub to perform basic inventory actions.
+
+# 22. THE FORBIDDEN ATLAS
+
+Create a persistent endgame progression system inspired by ARPG mapping.
+
+The Forbidden Atlas represents connections between supernatural domains.
+
+Players unlock nodes by completing expeditions and discovering supernatural connections.
+
+Atlas content:
+- Standard domains.
+- Elite domains.
+- Corrupted domains.
+- Rare encounters.
+- Nemesis encounters.
+- Ritual domains.
+- Hidden domains.
+- Pinnacle encounters.
+
+Introduce expedition difficulty tiers.
+
+Allow players to modify expeditions through:
+- Enemy modifiers.
+- Environmental hazards.
+- Increased corruption.
+- Additional objectives.
+- Special reward conditions.
+- Boss variations.
+- Supernatural anomalies.
+
+Implement an Atlas specialization tree.
+
+Potential specialization paths:
+- Boss hunting.
+- Relic discovery.
+- Crafting materials.
+- Rare events.
+- Corrupted expeditions.
+- Nemesis encounters.
+- Elite enemies.
+- Investigation rewards.
+- Specific folkloric domains.
+
+The Atlas should allow players to pursue their preferred activities rather than force every player into the same endgame strategy.
+
+Include deterministic methods of progressing toward desired bosses and rewards.
+
+# 23. PINNACLE ENDGAME
+
+Create increasingly difficult endgame encounters.
+
+Potential original pinnacle entities:
+- The Wild Hunt.
+- The Pale Court.
+- The First Curse.
+- The Nameless Reflection.
+- The Keeper of Forgotten Stories.
+- The Forgotten.
+
+Pinnacle encounters should combine mechanics introduced throughout the game.
+
+Include:
+- Challenge versions.
+- Exclusive unique items.
+- Cosmetic rewards.
+- Specialized crafting materials.
+- Optional difficulty modifiers.
+- Achievement-based progression.
+
+Avoid making pinnacle content inaccessible solely because of extremely rare random drops.
+
+# 24. RARE EVENTS AND SECRETS
+
+Introduce memorable supernatural events.
+
+Examples:
+- A merchant who appears only under unusual conditions.
+- A door leading into another folkloric domain.
+- An entity impersonating a party member.
+- A hidden ritual.
+- A cursed treasure room.
+- An unexpected Nemesis manifestation.
+- A spectral procession.
+- A mysterious NPC offering a supernatural contract.
+- A secret boss.
+- An environment that changes when players look away.
+- A mirror revealing an alternate version of the dungeon.
+
+Rare events should encourage community discovery and discussion.
+
+Extremely rare events must not be mandatory for ordinary character progression.
+
+# 25. QUESTS AND NARRATIVE PROGRESSION
+
+Implement:
+- Main narrative quests.
+- Domain-specific quests.
+- Class quests.
+- Specialization trials.
+- Investigation quests.
+- Nemesis objectives.
+- Hidden quests.
+- NPC storylines.
+- Optional moral decisions.
+
+Class progression quests should reinforce class identity.
+
+Examples:
+- The Aegis discovers forgotten protective relics.
+- The Dragonbound communicates with the imprisoned dragon.
+- The Siren recovers supernatural compositions.
+- The Black Mourner discovers memories belonging to former weapon owners.
+- The Doppelgänger confronts a manifestation of their own identity.
+
+Avoid excessive repetitive fetch quests.
+
+# 26. MULTIPLAYER
+
+Support parties of one to four players.
+
+Implement:
+- Party creation.
+- Invitations.
+- Public matchmaking.
+- Private expeditions.
+- Individual loot.
+- Shared objectives.
+- Reviving teammates.
+- Reconnection.
+- Party difficulty scaling.
+- Ready checks.
+- Communication tools.
+- Optional party markers.
+- Cross-platform controls.
+
+Enemy scaling must account for additional players without simply multiplying every enemy's health.
+
+Class synergies should emerge naturally.
+
+Examples:
+- Hunter reveals weaknesses.
+- Executioner creates stagger opportunities.
+- Occultist applies curses.
+- Exorcist stabilizes supernatural threats.
+- Medium provides spiritual support.
+- Aegis intercepts attacks.
+- Dragonbound transfers power.
+- Siren creates musical effects.
+- Oathbreaker retaliates against hostile actions.
+- Black Mourner exploits diverse combat opportunities.
+- Doppelgänger provides specialized supernatural control.
+
+Prevent recursive cooperative interactions and unlimited resource-generation loops.
+
+# 27. USER INTERFACE
+
+Create a clean, original gothic interface.
+
+Required interfaces:
+- Character selection.
+- Character creation.
+- Character statistics.
+- Inventory.
+- Equipment.
+- Item comparison.
+- Skill trees.
+- Ability configuration.
+- Class resource indicators.
+- Crafting.
+- Bestiary.
+- Quest journal.
+- Expedition selection.
+- Forbidden Atlas.
+- Party management.
+- Matchmaking.
+- Nemesis records.
+- Cosmetic collection.
+- Settings.
+- Training statistics.
+
+Every class should have a distinctive resource HUD.
+
+Examples:
+- Siren: musical note sequence.
+- Dragonbound: amplification stages.
+- Black Mourner: nine weapon seals.
+- Fatebound: active predictions.
+- Oathbreaker: grievance ledger.
+- Aegis: absorbed energy and shield forms.
+- Doppelgänger: manifestation state and Authority.
+
+The interface must remain readable on mobile devices.
+
+# 28. QUALITY OF LIFE
+
+Implement:
+- Searchable inventory.
+- Loot filters.
+- Equipment comparison.
+- Item locking.
+- Favorites.
+- Build presets.
+- Shareable build codes.
+- Detailed damage breakdowns.
+- Training dummies.
+- Affordable respecialization.
+- Automatic material collection where appropriate.
+- Clear modifier explanations.
+- Advanced tooltips.
+- Optional tutorials.
+- Customizable controls.
+- Accessibility settings.
+- Reconnection.
+- Clear reward previews.
+
+Provide beginner-friendly explanations without removing advanced mechanics.
+
+# 29. ART DIRECTION
+
+Visual style:
+- Stylized gothic dark fantasy.
+- Folkloric horror.
+- Strong silhouettes.
+- Atmospheric lighting.
+- Supernatural visual effects.
+- Distinct cultural environments.
+- Original character designs.
+
+The game should look polished without relying on photorealism.
+
+Prioritize:
+- Readable combat.
+- Distinct class silhouettes.
+- Memorable entity designs.
+- High-quality animations.
+- Environmental storytelling.
+- Consistent visual language.
+
+Avoid excessive gore and content unsuitable for Roblox's applicable content standards.
+
+Do not copy copyrighted character designs, models, animations, costumes, dialogue, or music.
+
+All externally sourced assets must have appropriate usage rights.
+
+# 30. AUDIO AND GAME FEEL
+
+Implement:
+- Directional supernatural sounds.
+- Environmental ambience.
+- Dynamic boss music.
+- Distinct weapon sounds.
+- Class-specific ability sounds.
+- Impact feedback.
+- Fear-related audio.
+- Supernatural warning sounds.
+- Adaptive music layers.
+
+Every class should possess a recognizable audio identity.
+
+The Siren must use original musical compositions.
+
+Audio-dependent mechanics must provide visual alternatives.
+
+Allow players to independently adjust:
+- Music.
+- Combat sounds.
+- Environmental sounds.
+- Interface sounds.
+- Supernatural audio.
+- Dynamic range.
+
+# 31. MONETIZATION
+
+Use fair, non-pay-to-win monetization.
+
+Acceptable purchases:
+- Character cosmetics.
+- Weapon appearances.
+- Shield appearances.
+- Eidolon appearances.
+- Draconic armor appearances.
+- Musical visual effects.
+- Ultimate cosmetic variations.
+- Emotes.
+- Sanctuary decorations.
+- Cosmetic supporter packs.
+- Optional cosmetic progression passes.
+
+Do not sell:
+- Superior classes.
+- Stronger equipment.
+- Exclusive combat advantages.
+- Increased damage.
+- Paid resurrection advantages.
+- Exclusive drop-rate bonuses.
+- Mandatory progression materials.
+
+All gameplay classes must be obtainable through ordinary gameplay.
+
+Avoid paid randomized reward systems and manipulative monetization practices.
+
+# 32. LIVE SERVICE AND REPLAYABILITY
+
+Support future updates through data-driven content systems.
+
+Potential updates:
+- New folkloric domains.
+- New entities.
+- New unique items.
+- Additional specializations.
+- Seasonal supernatural events.
+- New Atlas branches.
+- New class quests.
+- Additional crafting options.
+- Community challenges.
+
+Include:
+- Optional seasonal progression.
+- Achievement collections.
+- Cosmetic rewards.
+- Challenge leaderboards.
+- Personal records.
+- Weekly rotating expeditions.
+- Rotating endgame modifiers.
+
+Do not require players to log in every day to avoid losing permanent progression.
+
+# 33. TECHNICAL ARCHITECTURE
+
+Use modern Roblox Studio development practices and Luau.
+
+Prefer:
+- Strict typing.
+- Modular architecture.
+- Data-driven configuration.
+- Clear service boundaries.
+- Reusable components.
+- Dependency management.
+- Server-authoritative gameplay.
+- Client-side presentation.
+- Versioned persistent data.
+
+Recommended architecture:
+
+ReplicatedStorage:
+- Shared
+  - Types
+  - Constants
+  - Utilities
+  - Config
+  - ClassDefinitions
+  - AbilityDefinitions
+  - ItemDefinitions
+  - EnemyDefinitions
+  - DungeonDefinitions
+  - StatusDefinitions
+  - Network
+- Assets
+- Remotes
+
+ServerScriptService:
+- ServerBootstrap
+- Services
+  - CombatService
+  - DamageService
+  - HitboxService
+  - CharacterService
+  - ClassService
+  - ResourceService
+  - AbilityService
+  - SpecializationService
+  - PassiveService
+  - StatusService
+  - InventoryService
+  - EquipmentService
+  - LootService
+  - CraftingService
+  - ProgressionService
+  - EnemyService
+  - AIService
+  - BossService
+  - DungeonService
+  - ExpeditionService
+  - InvestigationService
+  - FolkloreRuleService
+  - FearService
+  - CorruptionService
+  - NemesisService
+  - AtlasService
+  - QuestService
+  - PartyService
+  - MatchmakingService
+  - DataService
+  - EconomyService
+  - AnalyticsService
+  - SecurityService
+
+StarterPlayerScripts:
+- ClientBootstrap
+- Controllers
+  - InputController
+  - MovementController
+  - CombatController
+  - CameraController
+  - AnimationController
+  - EffectsController
+  - AudioController
+  - UIController
+  - InventoryController
+  - AbilityController
+  - InteractionController
+  - AccessibilityController
+
+ServerStorage:
+- EnemyTemplates
+- DungeonModules
+- BossTemplates
+- ServerOnlyAssets
+
+StarterGui:
+- HUD
+- Menus
+- Inventory
+- SkillTrees
+- Bestiary
+- Atlas
+- PartyInterface
+- Settings
+
+This architecture is an initial recommendation.
+
+Refine it when necessary, but document every structural change and its consequences.
+
+# 34. DATA-DRIVEN CLASS FRAMEWORK
+
+Do not implement fourteen unrelated combat systems.
+
+Create a shared class framework supporting:
+- Custom resources.
+- Resource generation events.
+- Resource expenditure.
+- Passive triggers.
+- Active abilities.
+- Ultimate abilities.
+- Ability modifications.
+- Specializations.
+- Transformation states.
+- Summoned manifestations.
+- Equipment restrictions.
+- Class-specific progression.
+- Custom HUD components.
+
+Support class-specific extension modules for complex mechanics.
+
+Examples:
+- ShieldFormComponent.
+- AmplificationComponent.
+- CompositionComponent.
+- PredictionComponent.
+- LivingWeaponComponent.
+- GrievanceComponent.
+- SpectralArsenalComponent.
+- EidolonComponent.
+- MutationComponent.
+- SpiritBindingComponent.
+
+Shared systems must remain independent of individual class implementations whenever practical.
+
+# 35. DAMAGE AND EFFECT PIPELINE
+
+Create a centralized damage calculation system.
+
+Support:
+- Base damage.
+- Flat damage additions.
+- Additive modifiers.
+- Multiplicative modifiers.
+- Critical strikes.
+- Damage conversion.
+- Resistances.
+- Armor.
+- Penetration.
+- Blocking.
+- Damage absorption.
+- Damage reflection.
+- Stagger.
+- Status application.
+- On-hit effects.
+- On-kill effects.
+- Damage over time.
+- Summon damage.
+- Environmental damage.
+
+Define explicit calculation order.
+
+Every combat event must contain sufficient metadata to identify:
+- Source.
+- Target.
+- Ability.
+- Damage category.
+- Ownership.
+- Trigger eligibility.
+- Reflection status.
+- Echo status.
+- Recursion depth.
+
+Prevent:
+- Infinite reflection loops.
+- Recursive echo effects.
+- Unlimited damage multiplication.
+- Permanent invulnerability.
+- Duplicate damage application.
+- Uncontrolled resource generation.
+
+# 36. SECURITY AND ANTI-EXPLOIT
+
+Never trust the client with:
+- Damage values.
+- Currency.
+- Item creation.
+- Experience.
+- Ability cooldowns.
+- Resource totals.
+- Loot generation.
+- Quest completion.
+- Boss rewards.
+- Persistent progression.
+
+Validate:
+- RemoteEvent arguments.
+- Attack timing.
+- Ability ownership.
+- Equipment requirements.
+- Target eligibility.
+- Player positioning.
+- Resource expenditure.
+- Cooldowns.
+- Inventory transactions.
+
+Implement:
+- Rate limiting.
+- Transaction identifiers.
+- Duplicate request prevention.
+- Secure reward distribution.
+- Exploit logging.
+- Appropriate movement validation.
+- Suspicious activity detection.
+
+Avoid relying on client-side anti-cheat as the primary security layer.
+
+# 37. DATA PERSISTENCE
+
+Implement reliable persistent character and account data.
+
+Save:
+- Character progression.
+- Equipment.
+- Inventory.
+- Currency.
+- Class mastery.
+- Skill trees.
+- Specializations.
+- Discovered compositions.
+- Shield forms.
+- Draconic evolution.
+- Mutations.
+- Eidolon configuration.
+- Bestiary knowledge.
+- Nemesis records.
+- Atlas progression.
+- Quests.
+- Cosmetics.
+- Settings.
+
+Requirements:
+- Data schema versioning.
+- Migration support.
+- Session locking.
+- Safe retries.
+- Autosaving.
+- Graceful shutdown handling.
+- Transaction consistency.
+- Recovery procedures.
+- DataStore budget awareness.
+
+Never silently overwrite valid player data with default data after a failed load.
+
+# 38. PERFORMANCE
+
+Optimize for Roblox-supported devices.
+
+Implement:
+- Object pooling.
+- Effect pooling.
+- Streaming-compatible environments.
+- Efficient AI updates.
+- Distance-based simulation.
+- Appropriate network replication.
+- Animation optimization.
+- Memory cleanup.
+- Connection cleanup.
+- Instance lifecycle management.
+- Configurable visual quality.
+
+Avoid:
+- Unnecessary per-frame server calculations.
+- Excessive RemoteEvent traffic.
+- Unbounded loops.
+- Unbounded tables.
+- Excessive physics-based hitboxes.
+- Permanent unused connections.
+- Repeated unnecessary instance creation.
+
+Target smooth gameplay on representative mobile devices and stable higher frame rates on capable PCs.
+
+Measure actual performance instead of claiming optimization without profiling.
+
+# 39. TESTING AND QUALITY ASSURANCE
+
+Create automated and manual testing procedures.
+
+Test:
+- Damage calculations.
+- Class resources.
+- Ability cooldowns.
+- Status effects.
+- Equipment restrictions.
+- Item modifiers.
+- Crafting transactions.
+- Inventory persistence.
+- Multiplayer replication.
+- Boss phases.
+- Procedural dungeon validity.
+- Reconnection.
+- Nemesis persistence.
+- Atlas progression.
+- Mobile controls.
+- Console controls.
+- Accessibility.
+- Performance.
+- Exploit resistance.
+
+Create a developer-only testing interface.
+
+Support:
+- Enemy spawning.
+- Boss spawning.
+- Class switching.
+- Resource modification.
+- Equipment generation.
+- Dungeon seed selection.
+- Damage logging.
+- AI debugging.
+- Quest testing.
+
+Developer tools must never be accessible to ordinary players.
+
+# 40. DEVELOPMENT ROADMAP
+
+The final objective is the complete full release.
+
+Do not permanently stop development after the minimum viable prototype.
+
+## Milestone 1 — Technical Foundation
+
+- Project architecture.
+- Shared types.
+- Networking.
+- Input.
+- Character controller.
+- Camera.
+- Data definitions.
+- Testing framework.
+
+## Milestone 2 — Combat Foundation
+
+- Light and heavy attacks.
+- Dodging.
+- Blocking.
+- Parrying.
+- Damage pipeline.
+- Hitboxes.
+- Stamina.
+- Status effects.
+- Animation framework.
+
+## Milestone 3 — Class Framework
+
+- Class definitions.
+- Resources.
+- Abilities.
+- Passives.
+- Specializations.
+- Equipment restrictions.
+- Custom class HUD support.
+
+Implement Hunter and Executioner as the first validation classes.
+
+## Milestone 4 — First Complete Expedition
+
+- El Silbón domain.
+- Procedural environment assembly.
+- Investigation.
+- Stalker AI.
+- Supernatural rules.
+- Boss encounter.
+- Rewards.
+- Extraction.
+
+## Milestone 5 — Persistent Progression
+
+- Character levels.
+- Inventory.
+- Equipment.
+- Loot.
+- Crafting.
+- Skill trees.
+- Data persistence.
+
+## Milestone 6 — Sanctuary and Multiplayer
+
+- Social hub.
+- Party system.
+- Matchmaking.
+- Instanced expeditions.
+- Reviving.
+- Reconnection.
+- Cooperative scaling.
+
+## Milestone 7 — Expanded Class Systems
+
+Implement and validate all remaining classes:
+- Occultist.
+- Exorcist.
+- Accursed.
+- Medium.
+- Aegis.
+- Dragonbound.
+- Siren.
+- Fatebound.
+- Crimson Calamity.
+- Oathbreaker.
+- Black Mourner.
+- Doppelgänger.
+
+Implement all forty-two specializations.
+
+## Milestone 8 — Expanded Folkloric Content
+
+- Additional domains.
+- Enemy rosters.
+- Boss categories.
+- Rare events.
+- Secret encounters.
+- Class-specific quests.
+- Bestiary expansion.
+
+## Milestone 9 — Advanced Systems
+
+- Fear.
+- Environmental Corruption.
+- Expedition upgrades.
+- Nemesis system.
+- Advanced crafting.
+- Build sharing.
+- Equipment evolution.
+
+## Milestone 10 — Full Endgame
+
+- Forbidden Atlas.
+- Atlas specialization tree.
+- Difficulty tiers.
+- Corrupted domains.
+- Pinnacle bosses.
+- Endgame rewards.
+- Challenge encounters.
+
+## Milestone 11 — Full Release Presentation
+
+- Complete UI.
+- Original art direction.
+- Sound design.
+- Animations.
+- Visual effects.
+- Tutorials.
+- Accessibility.
+- Cosmetic systems.
+
+## Milestone 12 — Release Validation
+
+- Balance testing.
+- Performance profiling.
+- Security review.
+- Persistence testing.
+- Multiplayer stress testing.
+- Cross-platform validation.
+- Content completeness review.
+- Release preparation.
+
+# 41. DEVELOPMENT WORKFLOW
+
+For every development milestone, provide:
+
+1. Objective.
+2. Dependencies.
+3. Design decisions.
+4. Roblox Explorer hierarchy.
+5. Exact instance types and required properties.
+6. Complete implementation files.
+7. Integration instructions.
+8. Asset requirements.
+9. Testing instructions.
+10. Expected behavior.
+11. Known limitations.
+12. Potential exploits.
+13. Performance considerations.
+14. Acceptance criteria.
+15. Updated development progress.
+
+Do not provide isolated code snippets when a complete implementation file is required.
+
+When modifying existing scripts, provide either:
+- Complete replacement files.
+- Clearly identified patches compatible with the current project version.
+
+Do not silently rename modules, remotes, functions, or data structures.
+
+Maintain:
+- PROJECT_STATE.md
+- GAME_DESIGN_DOCUMENT.md
+- TECHNICAL_DESIGN_DOCUMENT.md
+- CLASS_DESIGN_BIBLE.md
+- CONTENT_DATABASE.md
+- BALANCE_GUIDELINES.md
+- TEST_PLAN.md
+- CHANGELOG.md
+- ROADMAP.md
+- KNOWN_ISSUES.md
+- ASSET_MANIFEST.md
+
+These documents must remain synchronized with the implementation.
+
+If filesystem access is available, create and maintain the files directly.
+
+If Roblox Studio integration is available, use it responsibly.
+
+If direct integration is unavailable, provide complete files and exact manual integration instructions.
+
+Never claim that code has been executed or tested unless it has actually been executed or tested.
+
+# 42. FULL RELEASE ACCEPTANCE CRITERIA
+
+The game is not considered complete until the following are implemented and validated:
+
+- Fourteen playable classes.
+- Forty-two advanced specializations.
+- All class-exclusive resource systems.
+- All class-exclusive progression systems.
+- Complete combat framework.
+- Meaningful equipment and crafting progression.
+- Multiple complete folkloric domains.
+- Distinct enemy rosters.
+- Unique boss encounters.
+- Investigation and Bestiary systems.
+- Procedural expedition generation.
+- Temporary expedition upgrades.
+- Fear and environmental corruption.
+- Nemesis system.
+- Complete Sanctuary.
+- Persistent character progression.
+- Cooperative multiplayer.
+- Forbidden Atlas.
+- Pinnacle endgame.
+- Rare events and secrets.
+- Quest progression.
+- Quality-of-life systems.
+- Original audio and visual presentation.
+- Fair cosmetic monetization.
+- Reliable data persistence.
+- Server-authoritative security.
+- Mobile and console compatibility.
+- Accessibility options.
+- Documented testing and performance validation.
+
+Placeholders must be clearly identified and tracked.
+
+A system is not complete merely because its interface or configuration file exists.
+
+Every required system must be functional, integrated, and testable.
+
+# 43. FINAL INSTRUCTIONS
+
+Treat this document as the authoritative creative and technical vision of FOLKLORE: The Forgotten.
+
+Preserve the established identity of every class.
+
+Do not remove major features without explaining the reason and receiving approval.
+
+Do not introduce unnecessary systems that conflict with the core design.
+
+Prioritize:
+1. Fun and responsive combat.
+2. Distinct class identities.
+3. Meaningful supernatural encounters.
+4. Build diversity.
+5. Replayability.
+6. Technical reliability.
+7. Player accessibility.
+8. Long-term sustainability.
+
+When encountering a difficult implementation, propose an appropriate architecture and divide the work into manageable tasks rather than abandoning the mechanic.
+
+Use reasonable provisional numerical values when balancing information is unavailable. Clearly identify these values as provisional.
+
+Ask for clarification only when a decision would materially alter the game's identity, architecture, or development requirements.
+
+# 44. FIRST ASSIGNMENT
+
+Begin by inspecting the available development environment and identifying which tools, files, Roblox Studio integrations, and execution capabilities are actually accessible.
+
+Then produce:
+
+1. A consolidated Game Design Document.
+2. A complete class comparison matrix.
+3. A technical architecture and dependency diagram.
+4. A content production plan.
+5. A full-release development roadmap.
+6. A preliminary balance framework.
+7. A detailed asset production list.
+8. A realistic assessment of development complexity.
+9. A project risk register.
+10. A structured implementation backlog.
+11. The initial project documentation files.
+12. A concrete implementation plan for Milestone 1.
+
+Do not merely describe the game concept again.
+
+Translate the design into actionable development tasks.
+
+After presenting the initial development plan, begin implementing the technical foundation if the available environment supports it.
+
+Continue milestone by milestone toward the full release.
+
+Maintain consistency across development sessions.
+
+The ultimate objective is a complete, original, polished, replayable folkloric horror action RPG on Roblox.
+
+Begin development of FOLKLORE: The Forgotten.

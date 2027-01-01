@@ -1,0 +1,161 @@
+{
+  "name": "FOLKLORE",
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": true,
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$ignoreUnknownInstances": true,
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "$ignoreUnknownInstances": true,
+        "Folklore": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "ClientBootstrap": {
+            "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/ClientBootstrap.client.luau"
+          },
+          "Controllers": {
+            "$className": "Folder",
+            "$ignoreUnknownInstances": true,
+            "InputController": {
+              "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/Controllers/InputController.luau"
+            },
+            "MovementController": {
+              "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/Controllers/MovementController.luau"
+            },
+            "CameraController": {
+              "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/Controllers/CameraController.luau"
+            },
+            "DevPanelController": {
+              "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/Controllers/DevPanelController.luau"
+            },
+            "CombatController": {
+              "$path": "src/StarterPlayer/StarterPlayerScripts/Folklore/Controllers/CombatController.luau"
+            }
+          }
+        }
+      }
+    },
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "$ignoreUnknownInstances": true,
+      "Folklore": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Shared": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "Types": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/Types.luau"
+          },
+          "Constants": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/Constants.luau"
+          },
+          "ClassDefinitions": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/ClassDefinitions.luau"
+          },
+          "Cleanup": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/Cleanup.luau"
+          },
+          "RateLimiter": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/RateLimiter.luau"
+          },
+          "NetSchema": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/NetSchema.luau"
+          },
+          "StatusDefinitions": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/StatusDefinitions.luau"
+          },
+          "DamagePipeline": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/DamagePipeline.luau"
+          },
+          "AttackDefinitions": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/AttackDefinitions.luau"
+          },
+          "Meter": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/Meter.luau"
+          },
+          "Defense": {
+            "$path": "src/ReplicatedStorage/Folklore/Shared/Defense.luau"
+          }
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$ignoreUnknownInstances": true,
+      "Folklore": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Services": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "NetworkService": {
+            "$path": "src/ServerScriptService/Folklore/Services/NetworkService.luau"
+          },
+          "CharacterService": {
+            "$path": "src/ServerScriptService/Folklore/Services/CharacterService.luau"
+          },
+          "DamageService": {
+            "$path": "src/ServerScriptService/Folklore/Services/DamageService.luau"
+          },
+          "DevService": {
+            "$path": "src/ServerScriptService/Folklore/Services/DevService.luau"
+          },
+          "CombatService": {
+            "$path": "src/ServerScriptService/Folklore/Services/CombatService.luau"
+          },
+          "SparringService": {
+            "$path": "src/ServerScriptService/Folklore/Services/SparringService.luau"
+          }
+        },
+        "ServerBootstrap": {
+          "$path": "src/ServerScriptService/Folklore/ServerBootstrap.server.luau"
+        }
+      }
+    },
+    "ServerStorage": {
+      "$className": "ServerStorage",
+      "$ignoreUnknownInstances": true,
+      "UnitTest": {
+        "$className": "Folder",
+        "$ignoreUnknownInstances": true,
+        "Cases": {
+          "$className": "Folder",
+          "$ignoreUnknownInstances": true,
+          "ClassDefinitions_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/ClassDefinitions_Test.luau"
+          },
+          "RateLimiter_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/RateLimiter_Test.luau"
+          },
+          "NetSchema_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/NetSchema_Test.luau"
+          },
+          "Cleanup_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/Cleanup_Test.luau"
+          },
+          "DamagePipeline_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/DamagePipeline_Test.luau"
+          },
+          "DamageService_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/DamageService_Test.luau"
+          },
+          "Meter_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/Meter_Test.luau"
+          },
+          "Defense_Test": {
+            "$path": "src/ServerStorage/UnitTest/Cases/Defense_Test.luau"
+          }
+        },
+        "RunUnitTest": {
+          "$path": "src/ServerStorage/UnitTest/RunUnitTest.luau"
+        }
+      },
+      "PROJECT_STATE": {
+        "$path": "src/ServerStorage/PROJECT_STATE.luau"
+      }
+    }
+  }
+}
